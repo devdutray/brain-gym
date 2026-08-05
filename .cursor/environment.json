@@ -1,0 +1,10 @@
+{
+  "name": "Brain Gym",
+  "install": "python3 -m pip install --user -r requirements.txt",
+  "terminals": [
+    {
+      "name": "flask-dev-server",
+      "command": "python3 app.py"
+    }
+  ]
+}
